@@ -6,6 +6,14 @@ from pathlib import Path
 """
 Compiles and runs a .c file.
 Creates a directory 'bin' in the current working directory to store the compiled binary.
+
+Usage:
+Create an alias so that this script can be invoked by just a single command.
+For example, set the alias like this.
+> alias c="python3 ~/python_scripts/run-c.py"
+and then use it like this from the directory containing the c file.
+> c factorial.c
+
 """
 def main():
     (filename, filepath) = validate_input()
